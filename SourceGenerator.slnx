@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="SourceGenerator.Api/SourceGenerator.Api.csproj" />
+  <Project Path="SourceGenerator.Generators/SourceGenerator.Generators.csproj" />
+</Solution>
